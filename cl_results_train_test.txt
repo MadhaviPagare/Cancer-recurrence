@@ -1,0 +1,49 @@
+mpagare@cs-gpu1:~$ source venv/bin/activate
+ (venv) mpagare@cs-gpu1:~$ python3 br_22_cl_aga.py
+Some weights of LongformerModel were not initialized from the model checkpoint at yikuan8/Clinical-Longformer and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Training: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████| 231/231 [01:56<00:00,  1.99it/s]
+
+Epoch 20/20
+H1: Train Loss: 0.1317, Val Loss: 0.1362, Accuracy: 0.9900
+Precision H1: 0.9900, Recall H1: 0.9900, F1 H1: 0.9900
+H2: Train Loss: 0.1201, Val Loss: 0.1358, Accuracy: 0.9891
+Precision H2: 0.9891, Recall H2: 0.9891, F1 H2: 0.9891
+H3: Train Loss: 0.1152, Val Loss: 0.1361, Custom Accuracy: 0.9571
+Precision H3: 0.9485619365847503,Recall H3:0.8817268810614819,F1 Score H3: 0.9139241301972152
+(venv) mpagare@cs-gpu1:~$ client_loop: send disconnect: Connection reset
+
+C:\Users\madha>ssh mpagare@cs-gpu1.cs.uml.edu
+(mpagare@cs-gpu1.cs.uml.edu) Password:
+Welcome to Ubuntu 24.04.2 LTS (GNU/Linux 6.8.0-60-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Wed May 28 03:15:42 PM EDT 2025
+
+  System load:    1.27              Temperature:           52.0 C
+  Usage of /home: 84.5% of 3.21TB   Processes:             749
+  Memory usage:   1%                Users logged in:       5
+  Swap usage:     0%                IPv4 address for eno1: 10.77.3.20
+
+ * Strictly confined Kubernetes makes edge and IoT secure. Learn how MicroK8s
+   just raised the bar for easy, resilient and secure K8s cluster deployment.
+
+   https://ubuntu.com/engage/secure-kubernetes-at-the-edge
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+1 additional security update can be applied with ESM Apps.
+Learn more about enabling ESM Apps service at https://ubuntu.com/esm
+
+
+(venv) mpagare@cs-gpu1:~$ python3 breast_22_cancer_cl_test_final.py
+Some weights of LongformerModel were not initialized from the model checkpoint at yikuan8/Clinical-Longformer and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[H1] Loss: 0.0948 | Acc: 0.9886 | Prec: 0.9886 | Rec: 0.9886 | F1: 0.9886
+[H2] Loss: 0.1067 | Acc: 0.9867 | Prec: 0.9867 | Rec: 0.9867 | F1: 0.9867
+[H3] Loss: 0.1336 | Custom Acc: 0.9613 | Prec: 0.9344 | Rec: 0.9352 | F1: 0.9348
